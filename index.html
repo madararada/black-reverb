@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#100e14">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Black Reverb">
+<title>BLACK REVERB — Последний аккорд</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon192.png">
+<link rel="apple-touch-icon" href="./icon192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="stage">
+<canvas id="world" width="1024" height="1536"></canvas>
+<div id="marks" class="layer"></div>
+<div id="hud" class="layer" hidden>
+<header><button id="place" class="space" data-go="map"></button>
+<button data-go="phone" aria-label="Телефон" class="ico" id="phone"></button>
+<button data-go="bag" aria-label="Инвентарь" class="ico" id="bag"></button>
+<button data-go="pause" aria-label="Пауза" class="ico" id="pause"></button></header>
+<button data-go="goal" id="goal"></button>
+<div id="pad"><div id="stick"></div></div><button id="sprint" aria-label="Бег"></button>
+<button id="act" data-go="use"></button>
+<button id="actionHint" data-go="use"></button>
+<div id="keytips">WASD · Ходьба　 SHIFT · Бег　 E · Действие　 M · Карта　 ESC · Пауза</div>
+</div>
+<div id="front" class="layer"></div>
+<div id="show" class="layer" hidden><div id="score"></div><button class="ico" id="break" data-go="break" aria-label="Пауза"></button><div id="judge"></div><div id="keys"></div></div>
+<div id="talk" class="layer" hidden></div>
+<div id="veil" class="layer" hidden><section id="panel" role="dialog"></section></div>
+<div id="toast" role="status" hidden></div><div id="mask"></div>
+<div id="loading" class="layer"><div>BLACK REVERB<small>Настраиваем гитары…</small></div></div>
+<input id="import" type="file" accept=".json,application/json" hidden>
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="reverb.js"></script></body></html>
